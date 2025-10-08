@@ -107,8 +107,8 @@ class HomePage extends StatelessWidget {
             borderRadius: BorderRadius.circular(16),
             gradient: LinearGradient(
               colors: [
-                color.withOpacity(0.1),
-                color.withOpacity(0.05),
+                color.withValues(alpha: 25),
+                color.withValues(alpha: 12),
               ],
             ),
           ),
@@ -117,7 +117,7 @@ class HomePage extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
-                  color: color.withOpacity(0.2),
+                  color: color.withValues(alpha: 50),
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Icon(

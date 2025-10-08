@@ -4,7 +4,7 @@ import 'package:widget_base/interface_widget.dart';
 import 'counter.dart';
 
 class DemoHomePage extends StatelessWidget {
-  const DemoHomePage({Key? key}) : super(key: key);
+  const DemoHomePage({super.key});
 
   @override
   Widget build(BuildContext context) {
